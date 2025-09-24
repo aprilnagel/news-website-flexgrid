@@ -1,0 +1,35 @@
+.grid-container{
+    border: 5px solid black;
+    height: 100vh;
+    padding: 10px;
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    grid-template-rows: repeat(5, 1fr);
+    gap: 10px;
+    
+}
+
+header{
+    border: 3px solid orange;
+    grid-column: 1 / 6;
+}
+.Categories{
+    border: 3px solid red;
+    grid-column: 2 / 6;
+    grid-row: 2 / 3
+}
+main{
+    border: 3px solid rgb(67, 40, 104);
+    grid-column: 2 / 6;
+    grid-row: 3 / 5;
+}
+.Stories{
+    border: 3px solid pink;
+    grid-row: 2 / 5;
+}
+
+
+footer{
+    border: 3px solid green;
+    grid-column: 1 / 6;
+}
